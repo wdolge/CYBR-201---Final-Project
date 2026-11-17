@@ -26,3 +26,26 @@ p {
   line-height: 1.8;
   margin-bottom: 16px;
 }
+#transaction-form {
+  margin-top: 10px;
+  padding: 15px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+#transaction-form input, 
+#transaction-form select {
+  width: 100%;
+  padding: 5px;
+  margin-top: 3px;
+}
+#transaction-form button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #dddddd;
+  border: 1px solid #999;
+  cursor: pointer;
+}
+#transaction-form button:hover {
+  background-color: #cccccc;
+}
