@@ -33,7 +33,7 @@
 			<p id="total-income">$0.00</p>
 		</article>
 
-		<article
+		<article>
 			<h3>Total Expenses</h3>
 			<p id="total-expenses">$0.00/p>
 		</article>
@@ -77,5 +77,22 @@
 		<button type="submit">Add Transaction</button>
 	</form>
    </section>
+   <section id="history">
+        <h2>History</h2>
+        <p>Review your past income and expenses below.</p>
+        <table id="history-table" border="1" cellpadding="8" style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+            <thead>
+                <tr style="background-color: #f2f2f2;">
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody id="history-list">
+            </tbody>
+        </table>
+    </section>
 </body>
 </html>
