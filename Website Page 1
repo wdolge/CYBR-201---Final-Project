@@ -35,7 +35,7 @@
 
 		<article
 			<h3>Total Expenses</h3>
-			<p id="total-expenses">$0.00>/p>
+			<p id="total-expenses">$0.00/p>
 		</article>
 
 		<article>
@@ -56,7 +56,7 @@
 
 		<label for="type">Transaction Type:</label>
 		<select id="type" required>
-			<option value="">Select TYpe</option>
+			<option value="">Select Type</option>
 			<option value="income">Income</option>
 			<option value="expense">Expense</option>
 		</select>
