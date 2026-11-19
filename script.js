@@ -50,7 +50,7 @@ window.onload = function() {
 
 function showHistoryTable() {
     var tableBody = document.getElementById("history-list");
-    tableBody.innerHTML = ""; // clear old rows so they don't duplicate
+    tableBody.innerHTML = "";
     
     for (var i = 0; i < allTransactions.length; i++) {
         var t = allTransactions[i];
