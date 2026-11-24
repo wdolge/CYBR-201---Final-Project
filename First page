@@ -15,6 +15,11 @@
 
   <main>
     <form id="login" autocomplete="off">
+      <label for="name">What should we call you? </label>
+      <input type="text" id"name" placeholder="Enter your name." required>
+
+      <br><br>
+
       <label for="email">Please enter a valid email: </label>
       <input type="email" id="email" placeholder="Enter a valid email." required>
 	
