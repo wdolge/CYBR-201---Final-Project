@@ -5,6 +5,10 @@ var balance = 0;
 var allTransactions = [];
 
 window.onload = function() {
+    var userName = localStorage.getItem("budgetUserName");
+
+    If (userName) {
+        document.getElementById("user-name").textContent = userName;
     var form = document.getElementById("transaction-form");
     
     form.addEventListener("submit", function(event) {
