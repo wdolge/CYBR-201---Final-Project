@@ -14,7 +14,7 @@
 <body>
 
 <header>
-    <h1>Track your budget!</h1>
+    <h1>Welcome back, <apan id"user-name">User</span>!</h1>
     <nav>
         <a href="#dashboard">Dashboard</a>
         <a href="#add-transaction">Add Transaction</a>
