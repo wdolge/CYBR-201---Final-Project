@@ -16,7 +16,7 @@
   <main>
     <form id="login" autocomplete="off">
       <label for="name">What should we call you? </label>
-      <input type="text" id"name" placeholder="Enter your name." required>
+      <input type="text" id="name" placeholder="Enter your name." required>
 
       <br><br>
 
