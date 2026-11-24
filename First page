@@ -45,11 +45,9 @@
 document.getElementById("login").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    var userName = document.getElementById("name").value.trim();
+    var userName = document.getElementById("name").value;
 
     localStorage.setItem("budgetUserName", userName);
-
-    alert("Name saved: " + localStorage.getItem("budgetUserName"));
 
     window.location.href = "dashboard.html";
 });
