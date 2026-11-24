@@ -7,11 +7,15 @@ var allTransactions = [];
 window.onload = function() {
     var userName = localStorage.getItem("budgetUserName");
 
-    If (userName) {
+    if (userName) {
         document.getElementById("user-name").textContent = userName;
+    }
+    
     var form = document.getElementById("transaction-form");
     
     form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        
         var descInput = document.getElementById("description").value;
         var amountInput = document.getElementById("amount").value;
         var typeInput = document.getElementById("type").value;
