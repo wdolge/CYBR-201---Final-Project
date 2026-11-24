@@ -39,5 +39,16 @@
 	<button type="submit">Log in</button>
    </form>
   </main>
+<script>
+document.getElementById("login").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    var userName = document.getElementById("name").value;
+
+    localStorage.setItem("budgetUserName", userName);
+
+    window.location.href = "dashboard.html";
+});
+</script>
 </body>
 </html>
