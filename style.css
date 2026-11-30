@@ -49,3 +49,142 @@ p {
 #transaction-form button:hover {
   background-color: #cccccc;
 }
+/* Page Layout */
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #f4f7f6;
+    margin: 0;
+}
+header {
+    background-color: #163a32;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+header h1 {
+    color: white;
+}
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+/* Main Sections */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+section h2 {
+    color: #163a32;
+}
+/* Dashboard Cards */
+.summary-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.summary-cards article {
+    flex: 1 1 200px;
+    padding: 20px;
+    background-color: #f0f7f3;
+    border-left: 5px solid #26966c;
+    border-radius: 8px;
+}
+.summary-cards article p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #163a32;
+}
+/* Form */
+#transaction-form {
+    width: 100%;
+    max-width: 400px;
+}
+#transaction-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#transaction-form input,
+#transaction-form select {
+    font-size: 16px;
+    min-height: 40px;
+    border-radius: 5px;
+}
+/* Buttons */
+#transaction-form button {
+    background-color: #20845e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 12px 18px;
+}
+#transaction-form button:hover {
+    background-color: #176647;
+}
+/* History Table */
+#history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+#history-table th,
+#history-table td {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    text-align: left;
+}
+#history-table th {
+    background-color: #e8f1ec;
+    color: #222222;
+}
+/* Keyboard Focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #163a32;
+    outline-offset: 3px;
+}
+/* Mobile Layout */
+@media (max-width: 600px) {
+    main {
+        padding: 0 12px;
+    }
+    section {
+        padding: 15px;
+    }
+    .summary-cards {
+        flex-direction: column;
+    }
+    #transaction-form {
+        max-width: 100%;
+    }
+    #history-table {
+        font-size: 14px;
+    }
+    #history-table th,
+    #history-table td {
+        padding: 6px;
+    }
+}
