@@ -23,12 +23,12 @@
       <br><br>
 
       <label for="email">Please enter a valid email: </label>
-      <input type="email" id="email" placeholder="Enter a valid email." required pattern=equired pattern="[^\s@]+@[^\s@]+\.[^\s@]+">>
+      <input type="email" id="email" placeholder="Enter a valid email." required pattern="[^\s@]+@[^\s@]+\.[^\s@]+">
 	
       <br><br>
 
       <label for="password">Please enter a valid password: </label>
-      <input type="password" id="password" placeholder="Enter a valid password." autocomplete="new-password" required pattern="[^\s@]+@[^\s@]+\.[^\s@]+">
+      <input type="password" id="password" placeholder="Enter a valid password." autocomplete="new-password" required pattern="(?=.*[A-Z])(?=.*[!@#$%^&*]).{8,}">
       <br><br>
 
 	<p>Password requirements:</p>
