@@ -12,6 +12,9 @@ window.onload = function() {
             event.preventDefault();
 
             var userName = document.getElementById("name").value.trim();
+            var email = document.getElementById("email").value.trim();var email = document.getElementById("email").value.trim();
+            if (userName === "") { alert("Please enter your name."); return; }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert("Please enter a valid email address."); return; }
             var password = document.getElementById("password").value;
 
            
