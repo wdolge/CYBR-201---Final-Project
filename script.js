@@ -6,18 +6,27 @@ var allTransactions = [];
 
 window.onload = function() {
     
+    // Login form handler
     var loginForm = document.getElementById("login");
     if (loginForm) {
         loginForm.addEventListener("submit", function(event) {
             event.preventDefault();
 
             var userName = document.getElementById("name").value.trim();
-            var email = document.getElementById("email").value.trim();var email = document.getElementById("email").value.trim();
-            if (userName === "") { alert("Please enter your name."); return; }
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert("Please enter a valid email address."); return; }
+            var email = document.getElementById("email").value.trim();
             var password = document.getElementById("password").value;
 
-           
+            // Check for empty name or email
+            if (userName === "") {
+                alert("Please enter your name.");
+                return;
+            }
+
+            if (email === "" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+
             var hasMinLength = password.length >= 8;
             var hasUppercase = /[A-Z]/.test(password);
             var hasSpecialChar = /[!@#$%^&*]/.test(password);
@@ -37,7 +46,7 @@ window.onload = function() {
         });
     }
 
-    
+    // Show user's name on the main page
     var userNameDisplay = document.getElementById("user-name");
     if (userNameDisplay) {
         var savedName = localStorage.getItem("budgetUserName");
@@ -46,16 +55,38 @@ window.onload = function() {
         }
     }
 
+    // Transaction form handler
     var form = document.getElementById("transaction-form");
     if (form) {
         form.addEventListener("submit", function(event) {
             event.preventDefault();
 
-            var descInput = document.getElementById("description").value;
+            var descInput = document.getElementById("description").value.trim();
             var amountInput = document.getElementById("amount").value;
             var typeInput = document.getElementById("type").value;
             var catInput = document.getElementById("category").value;
             var dateInput = document.getElementById("date").value;
+
+            // Prevent empty input or script/SQL injection characters
+            if (descInput === "") {
+                alert("Please enter a transaction name!");
+                return;
+            }
+
+            var badChars = /[<>;"']|--/;
+            if (badChars.test(descInput)) {
+                alert("Invalid characters detected! Please do not use <, >, ;, quotes, or --.");
+                return;
+            }
+
+            // Make sure type and category match allowed options
+            var validTypes = ["income", "expense"];
+            var validCategories = ["Food", "Bills", "Travel", "Entertainment", "Shopping", "Other"];
+
+            if (validTypes.indexOf(typeInput) === -1 || validCategories.indexOf(catInput) === -1) {
+                alert("Please select a valid type and category.");
+                return;
+            }
 
             var numericAmount = parseFloat(amountInput);
 
@@ -72,9 +103,9 @@ window.onload = function() {
 
             balance = totalIncome - totalExpenses;
 
-            document.getElementById("total-income").innerHTML = "$" + totalIncome.toFixed(2);
-            document.getElementById("total-expenses").innerHTML = "$" + totalExpenses.toFixed(2);
-            document.getElementById("remaining-balance").innerHTML = "$" + balance.toFixed(2);
+            document.getElementById("total-income").textContent = "$" + totalIncome.toFixed(2);
+            document.getElementById("total-expenses").textContent = "$" + totalExpenses.toFixed(2);
+            document.getElementById("remaining-balance").textContent = "$" + balance.toFixed(2);
 
             var singleTransaction = {
                 description: descInput,
@@ -99,20 +130,26 @@ function showHistoryTable() {
         var t = allTransactions[i];
 
         var row = document.createElement("tr");
+
+        // Using textContent instead of innerHTML so HTML/scripts cannot run (prevents XSS)
         var dateCell = document.createElement("td");
-        dateCell.innerHTML = t.date;
+        dateCell.textContent = t.date;
+
         var descCell = document.createElement("td");
-        descCell.innerHTML = t.description;
+        descCell.textContent = t.description;
+
         var catCell = document.createElement("td");
-        catCell.innerHTML = t.category;
+        catCell.textContent = t.category;
+
         var typeCell = document.createElement("td");
-        typeCell.innerHTML = t.type;
+        typeCell.textContent = t.type;
+
         var amountCell = document.createElement("td");
         if (t.type === "income") {
-            amountCell.innerHTML = "+$" + t.amount.toFixed(2);
+            amountCell.textContent = "+$" + t.amount.toFixed(2);
             amountCell.style.color = "green";
         } else {
-            amountCell.innerHTML = "-$" + t.amount.toFixed(2);
+            amountCell.textContent = "-$" + t.amount.toFixed(2);
             amountCell.style.color = "red";
         }
 
