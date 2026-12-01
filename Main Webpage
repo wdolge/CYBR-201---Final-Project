@@ -20,6 +20,7 @@
         <a href="#dashboard">Dashboard</a>
         <a href="#add-transaction">Add Transaction</a>
         <a href="#history">History</a>
+		<a href="#tips">Safety Tips</a>
     </nav>
 </header>
 
@@ -115,6 +116,25 @@
             </tbody>
         </table>
     </section>
+ <section id="tips">
+        <h2>Money Safety Tips</h2>
+        <p>Select a tip to read more.</p>
+
+		<details>
+            <summary>Never type sensitive data into a site you don't trust</summary>
+            <p>Passwords, Social Security numbers, and card numbers should only go into sites you reached yourself that use HTTPS.</p>
+        </details>
+
+		<details>
+            <summary>Watch for phishing messages about money</summary>
+            <p>Fake bank alerts push you to click fast. Check the sender, hover over links before clicking, and go to your bank's site directly instead.</p>
+        </details>
+
+		<details>
+            <summary>Websites must treat typed text as data, not code</summary>
+            <p>If a site inserts what you type into the page as HTML, an attacker can run a script (cross-site scripting, or XSS). This tracker shows your entries using <code>textContent</code> and checks every input before using it.</p>
+        </details>
+	</section>
 </main>
 </body>
 </html>
