@@ -85,6 +85,7 @@ window.onload = function() {
                                    "Business", 
                                    "Other income", 
                                    "Rent", 
+                                   "Transportation",
                                    "Food & Dining", 
                                    "Groceries", 
                                    "Travel", 
@@ -96,6 +97,21 @@ window.onload = function() {
             if (validTypes.indexOf(typeInput) === -1 || validCategories.indexOf(catInput) === -1) {
                 alert("Please select a valid type and category.");
                 return;
+            }
+
+            var incomeCategories = ["Salary", "Business", "Other income"];
+
+            var expenseCategories = ["Rent", "Transportation", "Food & Dining", "Groceries", "Travel", 
+                                     "Entertainment", "Shopping", "Other"]; 
+
+            if (typeInput === "income" && incomeCategories.indexOf(catInput) === -1) {
+                alert("Please select an income category.");
+                return;
+            }
+
+            if (typeInput === "expense" && expenseCategories.indexOf(catInput) === -1) {
+               alert("Please select an expense category.");
+               return;
             }
 
             var numericAmount = parseFloat(amountInput);
