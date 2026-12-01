@@ -81,7 +81,17 @@ window.onload = function() {
 
             // Make sure type and category match allowed options
             var validTypes = ["income", "expense"];
-            var validCategories = ["Food", "Bills", "Travel", "Entertainment", "Shopping", "Other"];
+            var validCategories = ["Salary",
+                                   "Business", 
+                                   "Other income", 
+                                   "Rent", 
+                                   "Food & Dining", 
+                                   "Groceries", 
+                                   "Trave", 
+                                   "Entertainment", 
+                                   "Shopping", 
+                                   "Other"
+                                  ];
 
             if (validTypes.indexOf(typeInput) === -1 || validCategories.indexOf(catInput) === -1) {
                 alert("Please select a valid type and category.");
