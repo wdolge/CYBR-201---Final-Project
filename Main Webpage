@@ -11,8 +11,11 @@
 
 <body>
 
+<!-- Header -->
 <header>
     <h1>Welcome, <span id="user-name"></span>!</h1>
+
+    <!-- Navigation -->
     <nav>
         <a href="#dashboard">Dashboard</a>
         <a href="#add-transaction">Add Transaction</a>
