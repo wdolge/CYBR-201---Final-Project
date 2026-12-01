@@ -17,7 +17,7 @@
   <p>Please enter a valid email address and password to access the Budget Tracker</p>
 </header>
 
-<!-- Login Form-->
+  <!-- Login Form -->
   <main>
     <form id="login" autocomplete="off">
 
