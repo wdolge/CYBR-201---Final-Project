@@ -14,7 +14,7 @@
 <!-- Header -->
 <header>
  	<img src="logo.svg" alt="Budget Tracker logo: a green coin with a dollar sign" width="64" height="64">
-	<h1>Welcome to the Budget Tracker!</h1>
+	<h1>Welcome to the Finance Tracker!</h1>
   	<h2>Please enter credentials: </h2>
   	<p>Please enter a valid email address and password to access the Budget Tracker</p>
 
