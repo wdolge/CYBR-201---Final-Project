@@ -87,7 +87,7 @@ window.onload = function() {
                                    "Rent", 
                                    "Food & Dining", 
                                    "Groceries", 
-                                   "Trave", 
+                                   "Travel", 
                                    "Entertainment", 
                                    "Shopping", 
                                    "Other"
