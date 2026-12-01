@@ -18,10 +18,7 @@
   	<h2>Please enter credentials: </h2>
   	<p>Please enter a valid email address and password to access the Budget Tracker</p>
 
-<nav aria-label="Main">
-	<a href="index.html">Sign In</a>
-	<a href="Main Page.html">Tracker</a>
-	</nav>
+
 </header>
 
   <!-- Login Form -->
