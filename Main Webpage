@@ -81,6 +81,7 @@
 
             <!-- Expense -->
             <option value="Rent">Rent</option>
+            <option value="Transportation">Transportation</option>
             <option value="Food & Dining">Food & Dining</option>
 			<option value="Groceries">Groceries</option>
 			<option value="Travel">Travel</option>
